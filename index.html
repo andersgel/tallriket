@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<title>Tallriket - Regnevokterens eventyr</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="gl"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="topleft"><div id="hearts"></div><div id="gems"></div><div id="streak"></div></div>
+  <div id="topright"><div id="mini"><canvas id="minimap" width="140" height="140"></canvas><span class="mn">N</span></div><div id="biomeinfo"></div><div id="qtrack"></div></div>
+  <div id="hotbar"></div>
+  <div id="prompt"></div>
+  <div id="cross"></div>
+  <div id="pixel"><b>Pixel</b><span id="ptext"></span></div>
+  <div id="banner"><h1></h1><p></p></div>
+  <div id="bossbar"><div class="bn"></div><div class="bb"><i></i></div></div>
+  <div id="hbtns"><button id="b-mute" title="Lyd av/på (K)">🔊</button><button id="b-inv" title="Sekk (Tab)">🎒</button><button id="b-map" title="Kart (M)">🗺</button><button id="b-jour" title="Journal (Q)">📖</button><button id="b-par" title="Foreldreside (P)">👪</button><button id="b-pause" title="Pause (Esc)">⏸</button></div>
+  <div id="vignette"></div>
+  <div id="toast"></div>
+</div>
+<div id="fx"></div>
+<div id="ui"></div>
+
+<div id="touch" style="display:none">
+  <div id="joy"><div id="joyknob"></div></div>
+  <button class="tbtn" id="tb-jump">Hopp</button><button class="tbtn" id="tb-atk">Sverd</button><button class="tbtn" id="tb-use">Bruk</button>
+  <button class="tbtn small" id="tb-run">Løp</button><button class="tbtn small" id="tb-place">Bygg</button>
+  <div id="tmenu"><button class="tbtn tiny" id="tb-inv">🎒</button><button class="tbtn tiny" id="tb-map">🗺</button><button class="tbtn tiny" id="tb-menu">⏸</button></div>
+</div>
+
+<div id="title">
+  <div class="tbox">
+    <div class="tlogo">TALLRIKET</div>
+    <div class="tsub">Regnevokterens eventyr</div>
+    <div class="tname"><label for="nameinp">Hva heter du?</label><input id="nameinp" maxlength="16" placeholder="Skriv navnet ditt" autocomplete="off"></div>
+    <div class="tbtns">
+      <button class="btn big primary" id="t-cont" style="display:none">Fortsett</button>
+      <button class="btn big primary" id="t-new">Nytt spill</button>
+      <button class="btn" id="t-set">Innstillinger</button>
+      <button class="btn" id="t-par">Foreldreside</button>
+    </div>
+    <div class="thelp">WASD gå &middot; mus se seg rundt &middot; Mellomrom hopp &middot; Shift løp &middot; E bruk &middot; klikk/J sverd &middot; høyreklikk bygg &middot; Tab sekk &middot; M kart &middot; P foreldreside &middot; Esc pause</div>
+    <div id="tload">Laster verden...</div>
+  </div>
+</div>
+<div id="loading" class="hidden">Bygger verden...</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="questions.js"></script>
+<script src="js/core.js"></script>
+<script src="js/blocks.js"></script>
+<script src="js/world.js"></script>
+<script src="js/mesh.js"></script>
+<script src="js/env.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/models.js"></script>
+<script src="js/input.js"></script>
+<script src="js/player.js"></script>
+<script src="js/camera.js"></script>
+<script src="js/entities.js"></script>
+<script src="js/save.js"></script>
+<script src="js/quiz-ui.js"></script>
+<script src="js/npc.js"></script>
+<script src="js/impostor.js"></script>
+<script src="js/crafting.js"></script>
+<script src="js/quests.js"></script>
+<script src="js/voice-manifest.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
